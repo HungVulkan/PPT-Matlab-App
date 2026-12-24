@@ -1,0 +1,25 @@
+# Numerical Methods Application (MATLAB App Designer)
+
+## Features
+- Root finding: Bisection, Fixed-point iteration, Newton
+- Interpolation: Newton, Lagrange
+- Regression: Linear, Power, Exponential (base e), Logarithmic
+- Differentiation: Forward, Backward, Central difference
+- Integration: Trapezoidal, Simpson's 1/3, Simpson's 3/8
+
+## How to Run
+1. Requires MATLAB and the Symbolic Math Toolbox
+2. Open `app1.mlapp` and click Run
+
+## Project Structure
+- `app1.mlapp`: user interface
+- `function/`: computation functions
+- `hinh_test/`: test screenshots
+
+## Team Members
+| Name | Student ID | Roles & Responsibilities |
+| :--- | :--- | :--- |
+| [**Vũ Quốc Hùng**](https://github.com/HungVulkan) | 24207015 | <ul><li>Github</li><li>Word Report</li><li>Final App Integration</li></ul> |
+| **Nguyễn Thanh Phú** | 24207036 | <ul><li>Interpolation</li><li>Regression</li></ul> |
+| **Nguyễn Cao Sơn** | 24207102 | <ul><li>Diferentiation</li><li>Integration</li></ul> |
+| **Nguyễn Thái Thành Đạt** | 24207088 | <ul><li>Root Finding</li><li>Technical Review</li></ul> |
