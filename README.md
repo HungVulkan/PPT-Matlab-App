@@ -23,14 +23,15 @@
 4. Save and click **Run**.
 
 ## Project Structure
-- `app1.mlapp`: user interface
+- `docs/`: project report
 - `function/`: computation functions
 - `hinh_test/`: test screenshots
+- `app.mlapp`: user interface
 
 ## Team Members
 | Name | Student ID | Roles & Responsibilities |
 | :--- | :--- | :--- |
 | [**Vũ Quốc Hùng**](https://github.com/HungVulkan) | 24207015 | <ul><li>Github</li><li>Word Report</li><li>Final App Integration</li></ul> |
 | **Nguyễn Thanh Phú** | 24207036 | <ul><li>Interpolation</li><li>Regression</li></ul> |
-| **Nguyễn Cao Sơn** | 24207102 | <ul><li>Diferentiation</li><li>Integration</li></ul> |
+| **Nguyễn Cao Sơn** | 24207102 | <ul><li>Differentiation</li><li>Integration</li></ul> |
 | **Nguyễn Thái Thành Đạt** | 24207088 | <ul><li>Root Finding</li><li>Technical Review</li></ul> |
