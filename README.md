@@ -21,7 +21,6 @@
    addpath(fullfile(fileparts(mfilename('fullpath')), 'function'));
    ```
 4. Save and click **Run**.
-
 ## Project Structure
 - `docs/`: project report
 - `function/`: computation functions
