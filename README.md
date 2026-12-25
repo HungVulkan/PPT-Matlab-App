@@ -32,5 +32,5 @@
 | :--- | :--- | :--- |
 | [**Vũ Quốc Hùng**](https://github.com/HungVulkan) | 24207015 | <ul><li>Github</li><li>Word Report</li><li>Final App Integration</li></ul> |
 | [**Nguyễn Thanh Phú**](https://github.com/nthanhphu283) | 24207036 | <ul><li>Interpolation</li><li>Regression</li></ul> |
-| **Nguyễn Cao Sơn** | 24207102 | <ul><li>Differentiation</li><li>Integration</li></ul> |
+| [**Nguyễn Cao Sơn**](https://github.com/HermitSon) | 24207102 | <ul><li>Differentiation</li><li>Integration</li></ul> |
 | **Nguyễn Thái Thành Đạt** | 24207088 | <ul><li>Root Finding</li><li>Technical Review</li></ul> |
