@@ -8,8 +8,19 @@
 - Integration: Trapezoidal, Simpson's 1/3, Simpson's 3/8
 
 ## How to Run
-1. Requires MATLAB and the Symbolic Math Toolbox
-2. Open `app.mlapp` and click Run
+
+**Requirements:** MATLAB and the Symbolic Math Toolbox
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/HungVulkan/PPT-Matlab-App.git
+   ```
+2. Open `app.mlapp` in MATLAB App Designer.
+3. Add a `StartupFcn` so the app can find the computation functions. In the Component Browser, right-click the app node, choose **Callbacks → Add StartupFcn callback**, then insert:
+   ```matlab
+   addpath(fullfile(fileparts(mfilename('fullpath')), 'function'));
+   ```
+4. Save and click **Run**.
 
 ## Project Structure
 - `app1.mlapp`: user interface
