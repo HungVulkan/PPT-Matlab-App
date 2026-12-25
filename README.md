@@ -9,7 +9,7 @@
 
 ## How to Run
 1. Requires MATLAB and the Symbolic Math Toolbox
-2. Open `app1.mlapp` and click Run
+2. Open `app.mlapp` and click Run
 
 ## Project Structure
 - `app1.mlapp`: user interface
