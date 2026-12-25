@@ -15,12 +15,9 @@
    ```bash
    git clone https://github.com/HungVulkan/PPT-Matlab-App.git
    ```
-2. Open `app.mlapp` in MATLAB App Designer.
-3. Add a `StartupFcn` so the app can find the computation functions. In the Component Browser, right-click the app node, choose **Callbacks → Add StartupFcn callback**, then insert:
-   ```matlab
-   addpath(fullfile(fileparts(mfilename('fullpath')), 'function'));
-   ```
-4. Save and click **Run**.
+2. Open `CK_SPDH.mlapp` in MATLAB App Designer.
+3. Click **Run**. The app adds the `function/` folder to the path on startup.
+
 ## Project Structure
 - `docs/`: project report
 - `function/`: computation functions
@@ -32,5 +29,5 @@
 | :--- | :--- | :--- |
 | [**Vũ Quốc Hùng**](https://github.com/HungVulkan) | 24207015 | <ul><li>Github</li><li>Word Report</li><li>Final App Integration</li></ul> |
 | [**Nguyễn Thanh Phú**](https://github.com/nthanhphu283) | 24207036 | <ul><li>Interpolation</li><li>Regression</li></ul> |
-| [**Nguyễn Cao Sơn**](https://github.com/HermitSon) | 24207102 | <ul><li>Differentiation</li><li>Integration</li></ul> |
+| **Nguyễn Cao Sơn** | 24207102 | <ul><li>Differentiation</li><li>Integration</li></ul> |
 | **Nguyễn Thái Thành Đạt** | 24207088 | <ul><li>Root Finding</li><li>Technical Review</li></ul> |
